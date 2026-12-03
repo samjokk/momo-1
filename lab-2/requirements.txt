@@ -4,6 +4,7 @@ scipy
 matplotlib
 scikit-learn
 ipykernel
+ipywidgets
 torch
 optuna
 jinja2
